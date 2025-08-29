@@ -1,7 +1,7 @@
 import tkinter as tk
 from datetime import datetime
 
-# customize msg
+# greeting according to the time
 hour = datetime.now().hour
 if 5 <= hour < 12:
     greeting = "Good Morning"
@@ -14,13 +14,12 @@ root = tk.Tk()
 root.title("Greeting")
 root.geometry("400x200")  
 
-# Set background color
 root.configure(bg="#2C3E50")   
 
-# window is always on top
+# To make the window on the top
 root.attributes("-topmost", True)
 
-# font & color
+
 msg = tk.Label(
     root,
     text=f"Hlw Owner!\n🌸{greeting}🌸\n🙏Radhe Radhe🙏",
@@ -31,8 +30,9 @@ msg = tk.Label(
 )
 msg.pack(expand=True)
 
-# close after 5 seconds
-root.after(5000, root.destroy)
+# close after 7 seconds
+root.after(7000, root.destroy)
 
 root.mainloop()
+
 
